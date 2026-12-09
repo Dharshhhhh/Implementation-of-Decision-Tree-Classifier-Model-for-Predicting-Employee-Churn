@@ -22,8 +22,8 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ```
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by: SAI KRIPA SK
-RegisterNumber:  212224040284
+Developed by: Dharshini R
+RegisterNumber:  212224220023
 */
 
 import pandas as pd
@@ -103,11 +103,10 @@ plt.show()
 ```
 
 ## Output:
-![Dataset](s1.png)
-![Info](s2.png)
-![Accuracy](s3.png)
-![Decision Tree](s4.png)
-
+<img width="757" height="337" alt="image" src="https://github.com/user-attachments/assets/957ec2b0-89b8-4e5a-aa6f-93b76d7b445e" />
+<img width="567" height="548" alt="image" src="https://github.com/user-attachments/assets/bd58d5e9-b859-4855-a099-6745e509969a" />
+<img width="848" height="742" alt="image" src="https://github.com/user-attachments/assets/3783d114-2c28-4dcf-ae33-f9a272d52e71" />
+<img width="1302" height="723" alt="image" src="https://github.com/user-attachments/assets/cdf0dd02-409c-4613-90b5-85e1589e37c4" />
 
 ## Result:
 Thus the program to implement the  Decision Tree Classifier Model for Predicting Employee Churn is written and verified using python programming.
